@@ -1,0 +1,9 @@
+.pio/
+.idea/
+.history
+*.iml
+*.lck
+~*
+*.kicad_prl
+*-backups
+fp-info-cacje
