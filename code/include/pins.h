@@ -21,7 +21,7 @@
 
 //AMP
 #define PIN_AMP_LRC     42
-#define PIN_AMR_BCLK    41
+#define PIN_AMP_BCLK    41
 #define PIN_AMP_DIN     7
 #define PIN_AMP_SD      8
 
