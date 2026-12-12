@@ -2,7 +2,7 @@
 
 // Display
 #define PIN_TFT_SCLK    12
-#define PIN_TFT_MOSI    12
+#define PIN_TFT_MOSI    11
 #define PIN_TFT_CS      10
 #define PIN_TFT_DC      4
 #define PIN_TFT_RST     5

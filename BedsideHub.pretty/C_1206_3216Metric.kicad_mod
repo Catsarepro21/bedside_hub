@@ -98,7 +98,7 @@
 		(roundrect_rratio 0.217391)
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/Models/C_1206_3216Metric.step"
+	(model "${KIPRJMOD}/../Models/C_1206_3216Metric.step"
 		(offset
 			(xyz 0 0 0)
 		)

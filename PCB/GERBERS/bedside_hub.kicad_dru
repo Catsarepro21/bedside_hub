@@ -1,7 +1,0 @@
-(version 1)
-(rule "M2 hardware excludes copper pads"
-  (condition "A.Type == 'Pad' && A.Pad_Type != 'NPTH, mechanical' && (A.intersectsArea('H1 4.5 mm M2 hardware') || A.intersectsArea('H2 4.5 mm M2 hardware') || A.intersectsArea('H3 4.5 mm M2 hardware') || A.intersectsArea('H4 4.5 mm M2 hardware'))")
-  (constraint disallow pad))
-(rule "Fused input minimum"
- (condition "A.NetName == '/VIN_19V5_FUSED'")
- (constraint track_width (min 0.6mm)))

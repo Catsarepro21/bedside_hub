@@ -45,5 +45,5 @@
 	(pad "1" smd rect (at -2.725 0) (size 2.95 3.5) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "3c980892-5975-443b-b107-7b7f3b547a88"))
 	(pad "2" smd rect (at 2.725 0) (size 2.95 3.5) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "abd42baa-8485-48fb-989e-f3dd5146be9d"))
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/Models/SRP7028A_Clearance.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+	(model "${KIPRJMOD}/../Models/SRP7028A_Clearance.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 )

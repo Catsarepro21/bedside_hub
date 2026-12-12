@@ -13858,7 +13858,7 @@
 				)
 			)
 		)
-		(property "Value" "RUEF400"
+		(property "Value" "RUEF250"
 			(at 40.64 38.1 90)
 			(show_name no)
 			(do_not_autoplace no)

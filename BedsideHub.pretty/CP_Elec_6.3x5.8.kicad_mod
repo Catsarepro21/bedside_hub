@@ -358,7 +358,7 @@
 		(roundrect_rratio 0.15625)
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/Models/CP_Elec_6.3x5.8.step"
+	(model "${KIPRJMOD}/../Models/CP_Elec_6.3x5.8.step"
 		(offset
 			(xyz 0 0 0)
 		)

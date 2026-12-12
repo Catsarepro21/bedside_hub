@@ -761,7 +761,7 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/Models/ESP32-S3-WROOM-1.step"
+	(model "${KIPRJMOD}/../Models/ESP32-S3-WROOM-1.step"
 		(offset
 			(xyz 0 0 0)
 		)

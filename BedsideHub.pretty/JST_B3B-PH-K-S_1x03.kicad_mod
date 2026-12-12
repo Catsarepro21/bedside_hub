@@ -44,5 +44,5 @@
 	(pad "2" thru_hole oval (at 2 0) (size 1.2 1.75) (drill 0.75) (layers "*.Cu" "*.Mask") (remove_unused_layers no))
 	(pad "3" thru_hole oval (at 4 0) (size 1.2 1.75) (drill 0.75) (layers "*.Cu" "*.Mask") (remove_unused_layers no))
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/Models/JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+	(model "${KIPRJMOD}/../Models/JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 )

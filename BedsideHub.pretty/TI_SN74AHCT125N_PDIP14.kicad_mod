@@ -38,5 +38,5 @@
 	(pad "14" thru_hole circle (at 7.62 0) (size 1.6 1.6) (drill 0.8) (layers "*.Cu" "*.Mask") (remove_unused_layers no))
 	(point (at 3.81 7.62) (size 1.27) (layer "F.Fab"))
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/Models/DIP-14_W7.62mm.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+	(model "${KIPRJMOD}/../Models/DIP-14_W7.62mm.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 )

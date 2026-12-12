@@ -39,5 +39,5 @@
 	(pad "2" thru_hole circle (at 0 4.5 90) (size 2 2) (drill 1.1) (layers "*.Cu" "*.Mask") (remove_unused_layers no) (uuid "fb69a4ef-5631-4eec-95ae-371086c3a151"))
 	(pad "2" thru_hole circle (at 6.5 4.5 90) (size 2 2) (drill 1.1) (layers "*.Cu" "*.Mask") (remove_unused_layers no) (uuid "140ea311-4c70-4ff0-a6b6-cb6845a5ed3b"))
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/Models/SW_PUSH_6mm.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+	(model "${KIPRJMOD}/../Models/SW_PUSH_6mm.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 )

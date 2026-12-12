@@ -524,7 +524,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "GERBERS/",
       "specctra_dsn": "",
       "step": "bedside_hub.step",
       "vrml": ""

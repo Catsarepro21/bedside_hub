@@ -31,5 +31,5 @@
 	(pad "2" smd roundrect (at 3.15 0) (size 2 3.8) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25) (uuid "118e82e2-9099-4e46-a269-1e2cb8448d5e"))
 	(pad "3" smd roundrect (at -3.15 2.3) (size 2 1.5) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25) (uuid "5046df04-2b74-45a5-867e-e33a5e51e59c"))
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/Models/SOT-223.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+	(model "${KIPRJMOD}/../Models/SOT-223.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 )
