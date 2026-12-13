@@ -50,8 +50,8 @@ Swap `SSID` and `PASS` on lines 10-11 of `code/src/main.cpp` with your Wi-Fi inf
 | USB-C Debug | Adafruit 4090 (`X1`) | `D-=19`, `D+=20` (ESD via `U5`) |
 | Boot / Reset | Tactile (`SW5`, `SW6`) | `BOOT=IO0`, `RESET=EN` |
 
-## Bill of Materials
-
+Onshape:
+https://cad.onshape.com/documents/2d314fe6577eaa8f9a1b59d4/w/64ee49ea90fe639d35d80e3a/e/36dfaf1252c3de195b4f4806?renderMode=0&uiState=6b1de21a9f30fffbfe40f495
 
 ### PCB Component BOM (`BOM.csv`)
 
