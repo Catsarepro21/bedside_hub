@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Bedside Hub")
-		(rev "3Q")
+		(rev "3R")
 	)
 	(lib_symbols
 	(symbol "Device:D_Schottky"
@@ -2576,7 +2576,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Connector*:*_1x??_* *Phoenix_Contact* *Adafruit_* *JST_B3B* *DFRobot_*"
+			(property "ki_fp_filters" "Connector*:*_1x??_* *Phoenix_Contact* *Adafruit_* *JST_B3B* *LED_Wire_1x03* *DFRobot_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -15302,7 +15302,7 @@
 				)
 			)
 		)
-		(property "Footprint" "BedsideHub:JST_B3B-PH-K-S_1x03"
+		(property "Footprint" "BedsideHub:LED_Wire_1x03_P2mm"
 			(at 62.23 179.07 0)
 			(hide yes)
 			(show_name no)

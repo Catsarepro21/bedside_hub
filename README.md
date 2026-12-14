@@ -6,6 +6,10 @@ A custom ESP32-S3 bedside hub that controls my room fan and lights over 433 MHz 
 <img width="779" height="448" alt="Bedside Hub Detail View" src="https://github.com/user-attachments/assets/6815b66c-c40b-4f69-a7a8-194e17cd0d6b" />
 
 
+## Rev 3R assembly
+
+Use [the Rev 3R Gerbers](Production/GERBERS.zip) with the [matching enclosure and wiring instructions](Production/CAD/FIT.md). Check the radio orientation before powering the board. The square pad at the lower left of J2 when viewed from the rear is GND. Use direct leads at J5.
+
 ## Quick Start
 
 Needs Python 3, the **19.5 V Dell brick powered on** (`X1` leaves `VBUS` unconnected by design), and a USB-C data cable plugged into `X1` (or flash `Production/firmware.bin` directly):
@@ -21,7 +25,7 @@ Swap `SSID` and `PASS` on lines 10-11 of `code/src/main.cpp` with your Wi-Fi inf
 ## Features
 
 - 2.0" IPS SPI display (`ST7789`, 240x320) that pulls the time over Wi-Fi NTP and dims its backlight in night mode
-- 433 MHz `CC1101` (`E07-M1101D-SMA`) radio to control my ceiling fan and room lights without needing the separate remote
+- 433 MHz `CC1101` (`E07-M1101D-TH`) radio to control my ceiling fan and room lights without needing the separate remote
 - `SK6812` RGBWW LED halo behind the case, driven through an `SN74AHCT125N` 5 V level shifter and dimmed with the front knob
 - `EC11` rotary encoder (with push switch) and 3 Cherry MX switches for toggling the light, RF fan/light command, and night mode
 - `MAX98357A` 3 W I2S amp wired to a salvaged 40 mm Echo Dot speaker, plus an `SPH0645` I2S MEMS mic behind a 2.5 mm pinhole on the faceplate
@@ -30,13 +34,13 @@ Swap `SSID` and `PASS` on lines 10-11 of `code/src/main.cpp` with your Wi-Fi inf
 ## Assembly Guide
 
 1. Solder all SMD passives (`R1-R10`, `C1-C18`), protection diodes (`D2`, `D3` on `F.Cu`; `U5` is optional for iron-only bring-up due to its 0.3 mm DRT-3 pads), inductor (`L1`), and regulators (`U2`, `U3`, `C19`) following `bedside_hub.kicad_sch`. Reflow `U2` (`AP64200SP-13`) with solder paste + hot air/hot plate, or heat the unmasked `B.Cu` thermal pad from below with flux after soldering the 8 legs.
-2. Solder `ESP32-S3-WROOM-1` (`U1`), `SN74AHCT125N` (`U4`), fuse (`F1`, `RUEF250`), switches (`SW1-SW6`), and headers. Solder the three Phoenix terminal blocks (`J1`, `J7`, `J8`) on `B.Cu` (double-check polarity before powering `J7`/`J8`, and keep combined 19.5 V draw `<= 2.5 A`). Use low-profile (`<= 6 mm`) headers for `J3`, `J4` (confirm the SPH0645 bottom acoustic port faces the faceplate pinhole), and `X1`.
+2. Solder `ESP32-S3-WROOM-1` (`U1`), `SN74AHCT125N` (`U4`), fuse (`F1`, `RUEF250`), switches (`SW1-SW6`), and headers. Solder the three Phoenix terminal blocks (`J1`, `J7`, `J8`) on `B.Cu` (double-check polarity before powering `J7`/`J8`, and keep combined 19.5 V draw `<= 2.5 A`). Keep the assembled height of `J3` and `J4` within 7.5 mm. Align the SPH0645 acoustic port with the faceplate pinhole and dry-fit `X1` with its cable.
 3. Before plugging in the breakouts, check for shorts on the 19.5 V, 5 V, and 3.3 V rails with a multimeter, then apply 19.5 V to `J1` and verify 5.0 V at `U2` and 3.3 V at `U3`.
 4. Print the STLs in `Production/CAD/` (~250-300 g of **PETG**—avoid PLA due to `U3`/`D3` heat inside the closed case), press 4 M2 heat-set inserts into the faceplate standoffs, and screw the PCB onto the front panel.
-5. Mount the 40 mm speaker, `SW3516` + MagSafe driver, display (`J6` uses 10-pin DFR0664 pinout; re-pin individually if using an 8-pin AliExpress ST7789), LED strip (JST-PH 3-pin on `J5`; cap brightness in firmware to stay within `U2`'s 2 A 5 V limit), and USB-C breakout (`X1`), feed the 19.5 V cord through the 11 mm rubber grommet into `J1`, and screw the faceplate onto the rear shell.
+5. Mount the 40 mm speaker, `SW3516` + MagSafe driver, display (`J6` uses 10-pin DFR0664 pinout; re-pin individually if using an 8-pin AliExpress ST7789), LED strip (solder directly to `J5` from the rear, 1 = +5 V, 2 = DIN, 3 = GND; cap brightness in firmware to stay within `U2`'s 2 A 5 V limit), and USB-C breakout (`X1`), feed the 19.5 V cord through the 11 mm rubber grommet into `J1`, and screw the faceplate onto the rear shell.
 6. Push the printed knob onto `SW1`, snap on the 3 keycaps, plug in USB-C, and flash `Production/firmware.bin` (or build from `code/` with `python -m platformio run -t upload`).
 
-## Pinout (Rev 3Q)
+## Pinout (Rev 3R)
 
 | Subsystem | Module / Header | ESP32-S3 GPIOs |
 | --- | --- | --- |
@@ -50,10 +54,14 @@ Swap `SSID` and `PASS` on lines 10-11 of `code/src/main.cpp` with your Wi-Fi inf
 | USB-C Debug | Adafruit 4090 (`X1`) | `D-=19`, `D+=20` (ESD via `U5`) |
 | Boot / Reset | Tactile (`SW5`, `SW6`) | `BOOT=IO0`, `RESET=EN` |
 
-Onshape:
-https://cad.onshape.com/documents/2d314fe6577eaa8f9a1b59d4/w/64ee49ea90fe639d35d80e3a/e/36dfaf1252c3de195b4f4806?renderMode=0&uiState=6b1de21a9f30fffbfe40f495
+## Bill of Materials
 
-### PCB Component BOM (`BOM.csv`)
+
+[Onshape design](https://cad.onshape.com/documents/2d314fe6577eaa8f9a1b59d4/w/64ee49ea90fe639d35d80e3a/e/36dfaf1252c3de195b4f4806?renderMode=0&uiState=6b1de21a9f30fffbfe40f495) · [Rev 3R print files](Production/CAD/) · [KiCad reports](Checks/)
+
+Use the Rev 3R STLs for printing. The Onshape model predates the latest enclosure changes.
+
+### PCB Component BOM ([order list](Bedside%20Hub%20Final%20Order%20BOM.csv))
 
 | Reference | Value | Footprint | Candidate MPN | Rating |
 | --- | --- | --- | --- | --- |
@@ -83,7 +91,7 @@ https://cad.onshape.com/documents/2d314fe6577eaa8f9a1b59d4/w/64ee49ea90fe639d35d
 | J2 | CC1101 Breakout Board | BedsideHub:Sullins_PPPC042LFBN-RC_2x04 | | |
 | J3 | Adafruit_3006_Amp | BedsideHub:Adafruit_3006_MAX98357A_Mono | | |
 | J4 | Adafruit_3421_Mic | BedsideHub:Adafruit_3421_SPH0645_I2S_Mic | | |
-| J5 | SK6812_LED_STRIP | BedsideHub:JST_B3B-PH-K-S_1x03 | | |
+| J5 | SK6812_LED_STRIP | BedsideHub:LED_Wire_1x03_P2mm | | |
 | J6 | DFR0664_Display | BedsideHub:DFRobot_DFR0664_Carrier_Socket_1x10 | | |
 | J7 | SW3516_VIN | BedsideHub:Phoenix_Contact_1715721_MKDS-1.5-2-5.08 | | |
 | J8 | Front_Charge_Board_VIN | BedsideHub:Phoenix_Contact_1715721_MKDS-1.5-2-5.08 | | |
@@ -118,11 +126,11 @@ https://cad.onshape.com/documents/2d314fe6577eaa8f9a1b59d4/w/64ee49ea90fe639d35d
 
 ```text
 bedside_hub/
-├── bedside_hub.kicad_pro / .kicad_sch / .kicad_pcb   # KiCad 10 Rev 3Q files
-├── BedsideHub.kicad_sym & BedsideHub.pretty/         # Symbol & footprint libraries
+├── PCB/                                              # KiCad 10 Rev 3R project, schematic, board and symbols
+├── BedsideHub.pretty/                                # Footprint library
 ├── Models/                                           # 3D models for KiCad
-├── CAD/                                              # Full non-printable STEP assembly
-├── Production/                                       # Gerbers, BOM.csv, firmware.bin, STLs
+├── CAD/                                              # PCB STEP model
+├── Production/                                       # Gerbers, firmware.bin, STLs
 └── code/                                             # PlatformIO firmware
 ```
 

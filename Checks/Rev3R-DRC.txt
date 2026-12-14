@@ -1,0 +1,29 @@
+** Drc report for bedside_hub.kicad_pcb **
+** Created on 2026-12-13T19:05:51 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 5 DRC violations **
+[lib_footprint_mismatch]: Footprint 'D_SMB' does not match copy in library 'BedsideHub'
+    Local override; warning
+    @(81.8000 mm, 64.1000 mm): Footprint D3
+[lib_footprint_mismatch]: Footprint 'AP64200_SO8EP' does not match copy in library 'BedsideHub'
+    Local override; warning
+    @(88.6200 mm, 89.3800 mm): Footprint U2
+[lib_footprint_mismatch]: Footprint 'Phoenix_Contact_1715721_MKDS-1.5-2-5.08' does not match copy in library 'BedsideHub'
+    Local override; warning
+    @(76.8600 mm, 75.0800 mm): Footprint J7
+[lib_footprint_mismatch]: Footprint 'Phoenix_Contact_1715721_MKDS-1.5-2-5.08' does not match copy in library 'BedsideHub'
+    Local override; warning
+    @(76.7800 mm, 86.4700 mm): Footprint J8
+[lib_footprint_mismatch]: Footprint 'Phoenix_Contact_1715721_MKDS-1.5-2-5.08' does not match copy in library 'BedsideHub'
+    Local override; warning
+    @(77.0775 mm, 63.8550 mm): Footprint J1
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - None
+
+** End of Report **

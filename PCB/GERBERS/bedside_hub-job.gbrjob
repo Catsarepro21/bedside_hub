@@ -5,13 +5,13 @@
       "Application": "Pcbnew",
       "Version": "10.0.6"
     },
-    "CreationDate": "2026-12-12T17:20:18-05:00"
+    "CreationDate": "2026-12-13T19:05:59-05:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "bedside_hub",
       "GUID": "62656473-6964-4655-9f68-75622e6b6963",
-      "Revision": "3Q"
+      "Revision": "3R"
     },
     "Size": {
       "X": 96.34,

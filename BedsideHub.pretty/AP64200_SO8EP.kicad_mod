@@ -311,7 +311,7 @@
 	)
 	(pad "9" thru_hole circle
 		(at -0.7 -1.2)
-		(size 0.6 0.6)
+		(size 0.7 0.7)
 		(drill 0.3)
 		(property pad_prop_heatsink)
 		(layers "*.Cu")
@@ -319,7 +319,7 @@
 	)
 	(pad "9" thru_hole circle
 		(at -0.7 0)
-		(size 0.6 0.6)
+		(size 0.7 0.7)
 		(drill 0.3)
 		(property pad_prop_heatsink)
 		(layers "*.Cu")
@@ -327,7 +327,7 @@
 	)
 	(pad "9" thru_hole circle
 		(at -0.7 1.2)
-		(size 0.6 0.6)
+		(size 0.7 0.7)
 		(drill 0.3)
 		(property pad_prop_heatsink)
 		(layers "*.Cu")
@@ -349,7 +349,7 @@
 	)
 	(pad "9" thru_hole circle
 		(at 0.7 -1.2)
-		(size 0.6 0.6)
+		(size 0.7 0.7)
 		(drill 0.3)
 		(property pad_prop_heatsink)
 		(layers "*.Cu")
@@ -357,7 +357,7 @@
 	)
 	(pad "9" thru_hole circle
 		(at 0.7 0)
-		(size 0.6 0.6)
+		(size 0.7 0.7)
 		(drill 0.3)
 		(property pad_prop_heatsink)
 		(layers "*.Cu")
@@ -365,7 +365,7 @@
 	)
 	(pad "9" thru_hole circle
 		(at 0.7 1.2)
-		(size 0.6 0.6)
+		(size 0.7 0.7)
 		(drill 0.3)
 		(property pad_prop_heatsink)
 		(layers "*.Cu")
