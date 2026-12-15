@@ -6,9 +6,9 @@ A custom ESP32-S3 bedside hub that controls my room fan and lights over 433 MHz 
 <img width="779" height="448" alt="Bedside Hub Detail View" src="https://github.com/user-attachments/assets/6815b66c-c40b-4f69-a7a8-194e17cd0d6b" />
 
 
-## Rev 3R assembly
+## Assembly
 
-Use [the Rev 3R Gerbers](Production/GERBERS.zip) with the [matching enclosure and wiring instructions](Production/CAD/FIT.md). Check the radio orientation before powering the board. The square pad at the lower left of J2 when viewed from the rear is GND. Use direct leads at J5.
+Use [Gerbers](Production/GERBERS.zip) Follow schematic
 
 ## Quick Start
 
@@ -40,7 +40,7 @@ Swap `SSID` and `PASS` on lines 10-11 of `code/src/main.cpp` with your Wi-Fi inf
 5. Mount the 40 mm speaker, `SW3516` + MagSafe driver, display (`J6` uses 10-pin DFR0664 pinout; re-pin individually if using an 8-pin AliExpress ST7789), LED strip (solder directly to `J5` from the rear, 1 = +5 V, 2 = DIN, 3 = GND; cap brightness in firmware to stay within `U2`'s 2 A 5 V limit), and USB-C breakout (`X1`), feed the 19.5 V cord through the 11 mm rubber grommet into `J1`, and screw the faceplate onto the rear shell.
 6. Push the printed knob onto `SW1`, snap on the 3 keycaps, plug in USB-C, and flash `Production/firmware.bin` (or build from `code/` with `python -m platformio run -t upload`).
 
-## Pinout (Rev 3R)
+## Pinout
 
 | Subsystem | Module / Header | ESP32-S3 GPIOs |
 | --- | --- | --- |
@@ -57,9 +57,9 @@ Swap `SSID` and `PASS` on lines 10-11 of `code/src/main.cpp` with your Wi-Fi inf
 ## Bill of Materials
 
 
-[Onshape design](https://cad.onshape.com/documents/2d314fe6577eaa8f9a1b59d4/w/64ee49ea90fe639d35d80e3a/e/36dfaf1252c3de195b4f4806?renderMode=0&uiState=6b1de21a9f30fffbfe40f495) · [Rev 3R print files](Production/CAD/) · [KiCad reports](Checks/)
+[Onshape design](https://cad.onshape.com/documents/2d314fe6577eaa8f9a1b59d4/w/64ee49ea90fe639d35d80e3a/e/36dfaf1252c3de195b4f4806?renderMode=0&uiState=6b1de21a9f30fffbfe40f495) · [Print Files](Production/CAD/) 
 
-Use the Rev 3R STLs for printing. The Onshape model predates the latest enclosure changes.
+Use STLs for printing.
 
 ### PCB Component BOM ([order list](BOM.csv))
 
