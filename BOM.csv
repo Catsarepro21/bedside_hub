@@ -1,55 +1,51 @@
-Item Name,Quantity,Reason,Link,Unit Price,Shipping,Total Price,Notes,Owned
-Dell 19.5V 65W Brick,1,Main 19.5V DC power in (J1),,$18.00,$0.00,$18.00,Salvaged,TRUE
-Echo Dot 40mm 4-Ohm Speaker + Base Weight,1,Audio out + enclosure weight,,$10.00,$0.00,$10.00,Salvaged,TRUE
-MagSafe Driver Board (D101 V3.0) + Coil,1,Wireless phone charging,,$8.00,$0.00,$8.00,Salvaged,TRUE
-Cherry MX Switches + Blank White Keycaps,3,Fan / light / mode buttons (SW2-SW4),,$0.83,$0.00,$2.49,Owned,TRUE
-JLCPCB Rev 3R PCB (5-board lot),1,Main 2-layer carrier board (96.3 x 86 mm),https://jlcpcb.com/,$2.00,$3.12,$5.12,All 5 boards plus 3.12 dollar shipping. .,FALSE
-ESP32-S3-WROOM-1-N16R8 (U1),1,"Main MCU (16MB Flash, 8MB PSRAM)",https://www.lcsc.com/product-detail/C2913202.html,$5.4889,,$5.49,,FALSE
-AP64200SP-13 5V Buck IC (U2),1,19.5V to 5V 2A step-down,https://www.lcsc.com/product-detail/C3192345.html,$0.8419,,$0.84,Might be kinda hard to solder,FALSE
-AMS1117-3.3 LDO Regulator (U3),5,3.3V rail for MCU / RF / mic,https://www.lcsc.com/product-detail/C6186.html,$0.2032,,$1.02,,FALSE
-SN74AHCT125N Level Shifter (U4),1,3.3V to 5V LED data shift,https://www.lcsc.com/product-detail/C354152.html,$0.8107,,$0.81,,FALSE
-TPD2EUSB30DRTR USB ESD Array (U5),1,USB D+/D- ESD protection,https://www.digikey.com/en/products/detail/texas-instruments/TPD2EUSB30DRTR/2193486,$1.2300,,$1.23,Optional for iron-only bring-up (0.3mm pads),FALSE
-SMBJ22A 22V TVS Diode (D2),10,19.5V input surge protection,https://www.lcsc.com/product-detail/C49066946.html,$0.0521,,$0.52,,FALSE
-STPS5L60U 60V 5A Schottky Diode (D3),1,Reverse-polarity protection,https://www.lcsc.com/product-detail/C157397.html,$0.6460,,$0.65,,FALSE
-RUEF250 2.5A Radial PPTC Fuse (F1),1,19.5V input overcurrent protection (protects D3),https://www.digikey.com/en/products/detail/littelfuse-inc/RUEF250/1045776,$0.58,,$0.58,Same 5.1mm pitch as RUEF400,FALSE
-10uH >=3.5A Shielded Inductor 7x7mm (L1),1,L1 for AP64200 5V buck,https://www.lcsc.com/product-detail/C2687402.html,$0.8159,,$0.82,,FALSE
-"10uF 50V X7R 1206 Ceramic Cap (C1, C2)",5,19.5V buck input filtering (2 used + spares),https://www.lcsc.com/product-detail/C694197.html,$0.5343,,$2.67,,FALSE
-"22uF 25V X5R 1206 Ceramic Cap (C4, C5)",5,5V buck output filtering (2 used + spares),https://www.lcsc.com/product-detail/C77091.html,$0.2136,,$1.07,1206 hand-solderable,FALSE
-22uF 10V Case-A Tantalum Cap (C6),2,AMS1117-3.3 output ESR stability (1 used + spare),https://www.lcsc.com/product-detail/C116575.html,$0.4996,,$1.00,,FALSE
-100uF 16V 6.3x5.8mm SMD Elec Cap (C19),1,5V rail bulk cap,https://www.digikey.com/en/products/detail/panasonic-industry/EEE-FK1C101P/701690,$0.61,,$0.61,,FALSE
-"10uF 10V X5R 0805 Ceramic Cap (C15, C17)",20,3.3V / 5V local bulk decoupling (2 used + spares),https://www.lcsc.com/product-detail/C17024.html,$0.0167,,$0.33,0805 hand-solderable,FALSE
-1uF 50V X7R 0805 Ceramic Cap (C8),10,EN reset RC delay cap (1 used + spares),https://www.lcsc.com/product-detail/C28323.html,$0.0234,,$0.23,0805 hand-solderable,FALSE
-"0.1uF (100nF) 50V X7R 0805 Cap (C3,C7,C9-C13,C16,C18)",20,IC & module decoupling (9 used + spares),https://www.lcsc.com/product-detail/C1711.html,$0.0116,,$0.23,0805 hand-solderable,FALSE
-5.6nF 50V X7R 0805 Ceramic Cap (C14),50,AP64200 soft-start / comp (1 used + spares),https://www.lcsc.com/product-detail/C113862.html,$0.0092,,$0.46,0805 hand-solderable,FALSE
-52.3k Ohm 1% 0805 Resistor (R1),100,AP64200 FB top resistor (sets 4.984V),https://www.lcsc.com/product-detail/C273887.html,$0.0030,,$0.30,,FALSE
-"10k Ohm 1% 0805 Resistor (R2-R4, R6-R8)",100,FB bottom + pull-ups (6 used + spares),https://www.lcsc.com/product-detail/C84376.html,$0.0036,,$0.36,0805 hand-solderable,FALSE
-330 Ohm 1% 0805 Resistor (R5),1,SK6812 LED data series damping,https://www.digikey.com/en/products/detail/yageo/RC0805FR-07330RL/727866,$0.10,,$0.10,After SN74AHCT125N level shifter,FALSE
-200k Ohm 1% 0805 Resistor (R9),1,AP64200 RT switching frequency set,https://www.digikey.com/en/products/detail/yageo/RC0805FR-07200KL/727724,$0.10,,$0.10,,FALSE
-14k Ohm 1% 0805 Resistor (R10),1,AP64200 compensation resistor,https://www.digikey.com/en/products/detail/yageo/RC0805FR-0714KL/727596,$0.10,,$0.10,,FALSE
-"2-Pos 5.08mm Screw Terminal (J1, J7, J8)",3,DC input + SW3516 + charge feeds,https://www.lcsc.com/product-detail/C480516.html,$0.5128,,$1.54,,FALSE
-2x4 (8-Pos) 2.54mm Female Header (J2 Socket),1,Socket for CC1101 RF module,https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC042LFBN-RC/810244,$0.6700,,$0.67,,FALSE
-EC11 15mm D-Shaft Rotary Encoder w/ Switch (SW1),1,Brightness / fan dial + push button,https://www.digikey.com/en/products/detail/bourns-inc/PEC11R-4015F-S0024/4499668,$2.6800,,$2.68,,FALSE
-"6x6mm THT Tactile Switch (SW5, SW6)",5,Internal BOOT & RESET buttons,https://www.lcsc.com/product-detail/C428628.html,$0.1502,,$0.75,F.Cu,FALSE
-2.54mm Male Pin Header (1x40),5,Breakout pins (J3/J4/X1/J6),https://www.lcsc.com/product-detail/C2337.html,$0.1656,,$0.83,,FALSE
-CC1101 433MHz Ebyte E07-M1101D-TH with spring antenna,1,Fan and light RF control (J2),https://www.aliexpress.us/item/3256807571201331.html,$3.95,,$3.95,,FALSE
-MAX98357A I2S 3W Mono Amp Breakout (J3),1,Drives Echo Dot speaker,https://www.aliexpress.us/item/3256807442706139.html,$2.0500,,$2.05,,FALSE
-SPH0645 I2S MEMS Mic Breakout (J4),1,Voice input for wake words / AI,https://www.aliexpress.us/item/3256810343657327.html,$4.3900,,$4.39,,FALSE
-"2.0"" 240x320 IPS SPI ST7789 display (8-pin)",1,AI text & status display,https://www.aliexpress.us/item/3256812428865635.html,$4.3900,,$4.39,,FALSE
-Adafruit 4090 USB-C Breakout (X1),1,Rear USB-C flashing / debug,https://www.digikey.com/en/products/detail/adafruit-industries-llc/4090/9951930,$2.9500,,$2.95,,FALSE
-SW3516 DC-to-USB-C PD Buck Module,1,19.5V to USB-C PD feed for MagSafe board,https://www.aliexpress.us/item/3256805819573840.html,$3.4500,,$3.45,,FALSE
-1m 5V SK6812 RGBWW Strip (30 LED/m),1,Halo / underglow lighting (direct solder to J5),https://www.aliexpress.us/item/2251832290002435.html,$6.2400,,$6.24,,FALSE
-22 AWG Hookup Wire,1,"Internal power, J5 LED leads, speaker & display wiring",https://www.aliexpress.us/item/3256811992723374.html,$2.0400,,$2.04,,FALSE
-M2x3 brass inserts (50 pack),1,4 inserts for enclosure,https://www.aliexpress.us/item/3256810175696879.html,$2.5500,,$2.55,,FALSE
-Female-female jumper ribbon,1,8 individual display leads,https://www.aliexpress.us/item/3256808885306350.html,$1.73,,$1.73,,FALSE
-M2x6 screws,1,Enclosure,https://www.aliexpress.us/item/2251832780603195.html,$1.08,,$1.08,,FALSE
-M3x45 screws,1,Enclosure (4 used),https://www.aliexpress.us/item/2255800934192800.html,$3.08,,$3.08,,FALSE
-M3x8 screws,1,Enclosure (3 used),https://www.aliexpress.us/item/2255800934192800.html,$2.54,,$2.54,,FALSE
-M3 nuts,1,Enclosure,https://www.aliexpress.us/item/2251832792236700.html,$1.21,,$1.21,,FALSE
-Essentra PGSB-2A split nylon bushing,1,Cable edge protection,https://www.digikey.com/en/products/detail/essentra-components/PGSB-2A/2410723,$0.35,,$0.35,,FALSE
-3D printing (Hack Club Print Legion),1,"PETG enclosure set from Production/CAD (housing, faceplate, knob, speaker cup and spacer)",https://printlegion.hackclub.com/,$30.00,,,Estrimated,FALSE
-Shipping,1,LCSC $9.78 + DigiKey $4.99 shipping,,,$14.77,$15.39,Includes $0.88 tariff less $0.26 AliExpress discount in total,FALSE
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-Total:,,,,,,$115.69,,
+Item Name,Quantity,Reason,Link,Unit Price,Total Price,Notes,Owned
+Dell 19.5V 65W Brick,1,Main 19.5V DC power in (J1),,$0.00,$0.00,Salvaged,TRUE
+Echo Dot 40mm 4-Ohm Speaker + Base Weight,1,Audio out + enclosure weight,,$0.00,$0.00,Salvaged,TRUE
+MagSafe Driver Board (D101 V3.0) + Coil,1,Wireless phone charging,,$0.00,$0.00,Salvaged,TRUE
+Cherry MX Switches + Blank White Keycaps,3,Fan / light / mode buttons (SW2-SW4),,$0.00,$0.00,Owned,TRUE
+JLCPCB Rev 3R PCB (5-board lot),1,Main 2-layer carrier board (96.3 x 86 mm),https://jlcpcb.com/,$5.12,$5.12,5 boards including $3.12 shipping,FALSE
+ESP32-S3-WROOM-1-N16R8 (U1),1,"Main MCU (16MB Flash, 8MB PSRAM)",https://www.lcsc.com/product-detail/C2913202.html,$5.4814,$5.48,,FALSE
+AP64200SP-13 5V Buck IC (U2),1,19.5V to 5V 2A step-down,https://www.lcsc.com/product-detail/C3192345.html,$0.8419,$0.84,Might be kinda hard to solder,FALSE
+AMS1117-3.3 LDO Regulator (U3),5,3.3V rail for MCU / RF / mic,https://www.lcsc.com/product-detail/C6186.html,$0.2032,$1.02,,FALSE
+SN74AHCT125N Level Shifter (U4),1,3.3V to 5V LED data shift,https://www.lcsc.com/product-detail/C354152.html,$0.8107,$0.81,,FALSE
+TPD2EUSB30DRTR USB ESD Array (U5),1,USB D+/D- ESD protection,https://www.digikey.com/en/products/detail/texas-instruments/TPD2EUSB30DRTR/2193486,$1.2300,$1.23,Optional for iron-only bring-up (0.3mm pads),FALSE
+SMBJ22A 22V TVS Diode (D2),10,19.5V input surge protection,https://www.lcsc.com/product-detail/C49066946.html,$0.0521,$0.52,,FALSE
+STPS5L60U 60V 5A Schottky Diode (D3),1,Reverse-polarity protection,https://www.lcsc.com/product-detail/C157397.html,$0.6460,$0.65,,FALSE
+RUEF250 2.5A Radial PPTC Fuse (F1),1,19.5V input overcurrent protection (protects D3),https://www.digikey.com/en/products/detail/littelfuse-inc/RUEF250/1045776,$0.58,$0.58,Same 5.1mm pitch as RUEF400,FALSE
+10uH >=3.5A Shielded Inductor 7x7mm (L1),1,L1 for AP64200 5V buck,https://www.lcsc.com/product-detail/C2687402.html,$0.8159,$0.82,,FALSE
+"10uF 50V X7R 1206 Ceramic Cap (C1, C2)",5,19.5V buck input filtering (2 used + spares),https://www.lcsc.com/product-detail/C694197.html,$0.5343,$2.67,,FALSE
+"22uF 25V X5R 1206 Ceramic Cap (C4, C5)",5,5V buck output filtering (2 used + spares),https://www.lcsc.com/product-detail/C77091.html,$0.2135,$1.07,1206 hand-solderable,FALSE
+22uF 10V Case-A Tantalum Cap (C6),2,AMS1117-3.3 output ESR stability (1 used + spare),https://www.lcsc.com/product-detail/C116575.html,$0.4996,$1.00,,FALSE
+100uF 16V 6.3x5.8mm SMD Elec Cap (C19),1,5V rail bulk cap,https://www.digikey.com/en/products/detail/panasonic-industry/EEE-FK1C101P/701690,$0.61,$0.61,,FALSE
+"10uF 10V X5R 0805 Ceramic Cap (C15, C17)",20,3.3V / 5V local bulk decoupling (2 used + spares),https://www.lcsc.com/product-detail/C17024.html,$0.0167,$0.33,0805 hand-solderable,FALSE
+1uF 50V X7R 0805 Ceramic Cap (C8),10,EN reset RC delay cap (1 used + spares),https://www.lcsc.com/product-detail/C28323.html,$0.0234,$0.23,0805 hand-solderable,FALSE
+"0.1uF (100nF) 50V X7R 0805 Cap (C3,C7,C9-C13,C16,C18)",20,IC & module decoupling (9 used + spares),https://www.lcsc.com/product-detail/C1711.html,$0.0089,$0.18,0805 hand-solderable,FALSE
+5.6nF 50V X7R 0805 Ceramic Cap (C14),50,AP64200 soft-start / comp (1 used + spares),https://www.lcsc.com/product-detail/C113862.html,$0.0092,$0.46,0805 hand-solderable,FALSE
+52.3k Ohm 1% 0805 Resistor (R1),100,AP64200 FB top resistor (sets 4.984V),https://www.lcsc.com/product-detail/C273887.html,$0.0030,$0.30,,FALSE
+"10k Ohm 1% 0805 Resistor (R2-R4, R6-R8)",100,FB bottom + pull-ups (6 used + spares),https://www.lcsc.com/product-detail/C84376.html,$0.0036,$0.36,0805 hand-solderable,FALSE
+330 Ohm 1% 0805 Resistor (R5),1,SK6812 LED data series damping,https://www.digikey.com/en/products/detail/yageo/RC0805FR-07330RL/727866,$0.10,$0.10,After SN74AHCT125N level shifter,FALSE
+200k Ohm 1% 0805 Resistor (R9),1,AP64200 RT switching frequency set,https://www.digikey.com/en/products/detail/yageo/RC0805FR-07200KL/727724,$0.10,$0.10,,FALSE
+14k Ohm 1% 0805 Resistor (R10),1,AP64200 compensation resistor,https://www.digikey.com/en/products/detail/yageo/RC0805FR-0714KL/727596,$0.10,$0.10,,FALSE
+"2-Pos 5.08mm Screw Terminal (J1, J7, J8)",3,DC input + SW3516 + charge feeds,https://www.lcsc.com/product-detail/C480516.html,$0.5121,$1.54,,FALSE
+2x4 (8-Pos) 2.54mm Female Header (J2 Socket),1,Socket for CC1101 RF module,https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC042LFBN-RC/810244,$0.6700,$0.67,,FALSE
+EC11 15mm D-Shaft Rotary Encoder w/ Switch (SW1),1,Brightness / fan dial + push button,https://www.digikey.com/en/products/detail/bourns-inc/PEC11R-4015F-S0024/4499668,$2.6800,$2.68,,FALSE
+"6x6mm THT Tactile Switch (SW5, SW6)",5,Internal BOOT & RESET buttons,https://www.lcsc.com/product-detail/C428628.html,$0.1502,$0.75,F.Cu,FALSE
+2.54mm Male Pin Header (1x40),5,Breakout pins (J3/J4/X1/J6),https://www.lcsc.com/product-detail/C2337.html,$0.1654,$0.83,,FALSE
+CC1101 433MHz Ebyte E07-M1101D-TH with spring antenna,1,Fan and light RF control (J2),https://www.aliexpress.us/item/3256807571201331.html,$3.92,$3.92,,FALSE
+MAX98357A I2S 3W Mono Amp Breakout (J3),1,Drives Echo Dot speaker,https://www.aliexpress.us/item/3256807442706139.html,$2.0500,$2.05,,FALSE
+SPH0645 I2S MEMS Mic Breakout (J4),1,Voice input for wake words / AI,https://www.aliexpress.us/item/3256810343657327.html,$4.22,$4.22,,FALSE
+"2.0"" 240x320 IPS SPI ST7789 display (8-pin)",1,AI text & status display,https://www.aliexpress.us/item/3256812428865635.html,$4.36,$4.36,,FALSE
+Adafruit 4090 USB-C Breakout (X1),1,Rear USB-C flashing / debug,https://www.digikey.com/en/products/detail/adafruit-industries-llc/4090/9951930,$2.9500,$2.95,,FALSE
+SW3516 DC-to-USB-C PD Buck Module,1,19.5V to USB-C PD feed for MagSafe board,https://www.aliexpress.us/item/3256805819573840.html,$3.4500,$3.45,,FALSE
+1m 5V SK6812 RGBWW Strip (30 LED/m),1,Halo / underglow lighting (direct solder to J5),https://www.aliexpress.us/item/2251832290002435.html,$6.2400,$6.24,,FALSE
+22 AWG Hookup Wire,1,"Internal power, J5 LED leads, speaker & display wiring",https://www.aliexpress.us/item/3256811992723374.html,$2.01,$2.01,,FALSE
+M2x3 brass inserts (50 pack),1,4 inserts for enclosure,https://www.aliexpress.us/item/3256810175696879.html,$2.59,$2.59,,FALSE
+Female-female jumper ribbon,1,8 individual display leads,https://www.aliexpress.us/item/3256808885306350.html,$1.73,$1.73,,FALSE
+M2x6 screws,1,Enclosure,https://www.aliexpress.us/item/2251832780603195.html,$1.08,$1.08,,FALSE
+M3x45 screws,1,Enclosure (4 used),https://www.aliexpress.us/item/2255800934192800.html,$3.08,$3.08,,FALSE
+M3x8 screws,1,Enclosure (3 used),https://www.aliexpress.us/item/2255800934192800.html,$2.54,$2.54,,FALSE
+M3 nuts,1,Enclosure,https://www.aliexpress.us/item/2251832792236700.html,$1.21,$1.21,,FALSE
+Essentra PGSB-2A split nylon bushing,1,Cable edge protection,https://www.digikey.com/en/products/detail/essentra-components/PGSB-2A/2410723,$0.35,$0.35,,FALSE
+3D printing (Hack Club Print Legion),1,"PETG enclosure set from Production/CAD (housing, faceplate, knob, speaker cup and spacer)",https://printlegion.hackclub.com/,$30.00,$30.00,Estimated,FALSE
+Shipping,1,LCSC and DigiKey shipping with tariff and discounts,,$15.39,$15.39,LCSC $9.78 + DigiKey $4.99 + tariff $0.88 - AliExpress discount $0.26,FALSE
+Total:,,,,,$118.22,,
