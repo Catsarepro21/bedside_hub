@@ -61,7 +61,7 @@ Swap `SSID` and `PASS` on lines 10-11 of `code/src/main.cpp` with your Wi-Fi inf
 
 Use the Rev 3R STLs for printing. The Onshape model predates the latest enclosure changes.
 
-### PCB Component BOM ([order list](Bedside%20Hub%20Final%20Order%20BOM.csv))
+### PCB Component BOM ([order list](BOM.csv))
 
 | Reference | Value | Footprint | Candidate MPN | Rating |
 | --- | --- | --- | --- | --- |
