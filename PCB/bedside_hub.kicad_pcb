@@ -963,7 +963,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Models/J3_Envelope.step"
 			(offset
-				(xyz 0 0 8)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -7588,7 +7588,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Models/J4_Envelope.step"
 			(offset
-				(xyz 0 0 8)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -8682,7 +8682,7 @@
 			(uuid "2759bac6-f2f1-4984-b5ae-01eebb09b927")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../Models/PinSocket_1x10_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/../Models/J6_Display_Leads.step"
 			(offset
 				(xyz 0 0 0)
 			)
