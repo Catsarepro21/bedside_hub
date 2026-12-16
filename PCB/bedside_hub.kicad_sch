@@ -6,7 +6,6 @@
 	(paper "A4")
 	(title_block
 		(title "Bedside Hub")
-		(rev "3R")
 	)
 	(lib_symbols
 	(symbol "Device:D_Schottky"

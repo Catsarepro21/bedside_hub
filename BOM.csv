@@ -3,7 +3,7 @@ Dell 19.5V 65W Brick,1,Main 19.5V DC power in (J1),,$0.00,$0.00,Salvaged,TRUE
 Echo Dot 40mm 4-Ohm Speaker + Base Weight,1,Audio out + enclosure weight,,$0.00,$0.00,Salvaged,TRUE
 MagSafe Driver Board (D101 V3.0) + Coil,1,Wireless phone charging,,$0.00,$0.00,Salvaged,TRUE
 Cherry MX Switches + Blank White Keycaps,3,Fan / light / mode buttons (SW2-SW4),,$0.00,$0.00,Owned,TRUE
-JLCPCB Rev 3R PCB (5-board lot),1,Main 2-layer carrier board (96.3 x 86 mm),https://jlcpcb.com/,$5.12,$5.12,5 boards including $3.12 shipping,FALSE
+JLCPCB PCB (5-board lot),1,Main 2-layer carrier board (96.3 x 86 mm),https://jlcpcb.com/,$5.12,$5.12,5 boards including $3.12 shipping,FALSE
 ESP32-S3-WROOM-1-N16R8 (U1),1,"Main MCU (16MB Flash, 8MB PSRAM)",https://www.lcsc.com/product-detail/C2913202.html,$5.4814,$5.48,,FALSE
 AP64200SP-13 5V Buck IC (U2),1,19.5V to 5V 2A step-down,https://www.lcsc.com/product-detail/C3192345.html,$0.8419,$0.84,Might be kinda hard to solder,FALSE
 AMS1117-3.3 LDO Regulator (U3),5,3.3V rail for MCU / RF / mic,https://www.lcsc.com/product-detail/C6186.html,$0.2032,$1.02,,FALSE
@@ -48,4 +48,4 @@ M3 nuts,1,Enclosure,https://www.aliexpress.us/item/2251832792236700.html,$1.21,$
 Essentra PGSB-2A split nylon bushing,1,Cable edge protection,https://www.digikey.com/en/products/detail/essentra-components/PGSB-2A/2410723,$0.35,$0.35,,FALSE
 3D printing (Hack Club Print Legion),1,"PETG enclosure set from Production/CAD (housing, faceplate, knob, speaker cup and spacer)",https://printlegion.hackclub.com/,$30.00,$30.00,Estimated,FALSE
 Shipping,1,LCSC and DigiKey shipping with tariff and discounts,,$15.39,$15.39,LCSC $9.78 + DigiKey $4.99 + tariff $0.88 - AliExpress discount $0.26,FALSE
-Total:,,,,,$118.22,,
+Total:,,,,,$118.23,,

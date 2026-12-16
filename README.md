@@ -126,7 +126,7 @@ Use STLs for printing.
 
 ```text
 bedside_hub/
-├── PCB/                                              # KiCad 10 Rev 3R project, schematic, board and symbols
+├── PCB/                                              # KiCad 10 project, schematic, board and symbols
 ├── BedsideHub.pretty/                                # Footprint library
 ├── Models/                                           # 3D models for KiCad
 ├── CAD/                                              # PCB STEP model
